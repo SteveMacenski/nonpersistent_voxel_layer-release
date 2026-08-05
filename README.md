@@ -1,3 +1,26 @@
+## nonpersistent_voxel_layer (lyrical) - 2.7.0-1
+
+The packages in the `nonpersistent_voxel_layer` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release nonpersistent_voxel_layer --track lyrical --rosdistro lyrical --edit` on `Wed, 05 Aug 2026 19:50:09 -0000`
+
+The `nonpersistent_voxel_layer` package was released.
+
+Version of package(s) in repository `nonpersistent_voxel_layer`:
+
+- upstream repository: https://github.com/SteveMacenski/nonpersistent_voxel_layer.git
+- release repository: unknown
+- rosdistro version: `null`
+- old version: `null`
+- new version: `2.7.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.3`
+- catkin_pkg version: `1.1.0`
+- rosdep version: `0.26.0`
+- rosdistro version: `1.0.1`
+- vcstools version: `0.1.42`
+
+
 ## nonpersistent_voxel_layer (kilted) - 2.6.0-1
 
 The packages in the `nonpersistent_voxel_layer` repository were released into the `kilted` distro by running `/usr/bin/bloom-release nonpersistent_voxel_layer --rosdistro kilted --track kilted --edit --new-track` on `Mon, 09 Jun 2025 19:49:23 -0000`
